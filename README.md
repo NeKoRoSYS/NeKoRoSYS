@@ -135,15 +135,6 @@ Service fee varies depending on complexity and time spent.
 
 <br>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeKoRoSYS/NeKoRoSYS/38e6590ed63cbe7026d21cce79ed12a26f3f9def/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NeKoRoSYS/NeKoRoSYS/38e6590ed63cbe7026d21cce79ed12a26f3f9def/github-contribution-grid-snake.svg">
-  <img alt="Logo" src="https://raw.githubusercontent.com/NeKoRoSYS/NeKoRoSYS/38e6590ed63cbe7026d21cce79ed12a26f3f9def/github-contribution-grid-snake-dark.svg">
-</picture>
-</div>
-<br>
-
 <h2 align="center"> My Tech Stack </h2>
 <br>
 
