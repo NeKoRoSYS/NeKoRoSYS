@@ -117,14 +117,13 @@ Generating code is one thing, but you also need someone who can understand and l
 
 <h3>My Specialties</h3>
 
-- Code review and validation
-- CI/CD workflows
 - Unity Game Development
+- Discord Chatbot Development
 - Arch Linux System Administration
+- CI/CD workflows
 - Web Design and General UI/UX
 - RESTful API, WebSockets, and Databases
 - Software Containerization and Orchestration
-- Discord Chatbot Development
 
 If your idea does not fall under any of these categories, you are still welcome to contact me and discuss it.
 
