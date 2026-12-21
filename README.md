@@ -56,7 +56,7 @@
         <br><br>
         ↳ Powered by <a href="https://github.com/NeKoRoSYS/NeKoRoPIE">NeKoRoPIE</a>!
 		<br><br>
-		<b>The Problem:</b> How-to videos that teach how to build Discord bots that are often outdated or incomplete.
+		<b>The Problem:</b> How-to videos that teach how to build Discord bots are often outdated or incomplete.
 		<br><br>
 		<b>The Solution:</b> I worked on <b>NeKoRoBOT</b> to provide a reliable template to make Discord bots using a polyglot monorepo + microservices setup.
       </td>
