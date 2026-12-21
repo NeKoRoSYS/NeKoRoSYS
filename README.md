@@ -117,9 +117,11 @@ Generating code is one thing, but you also need someone who can understand and l
 
 <h3>My Specialties</h3>
 
+- Code review and validation
+- CI/CD workflows
 - Unity Game Development
 - Arch Linux System Administration
-- Frontend Web Design and General UI/UX
+- Web Design and General UI/UX
 - RESTful API, WebSockets, and Databases
 - Software Containerization and Orchestration
 - Discord Chatbots Development
