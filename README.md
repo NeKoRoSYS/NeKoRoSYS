@@ -113,7 +113,7 @@
 
 <br>
 
-I am a Software Engineer and Graphic Designer with an eager mindset to learn, adapt, and deliver.
+Generating code is one thing, but you also need someone who can understand and lay out the systems. That's what I do! I am a Software Engineer and Graphic Designer with an eager mindset to learn, adapt, and deliver.
 
 <h3>My Specialties</h3>
 
