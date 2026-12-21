@@ -35,7 +35,7 @@
 		<br><br>
 		<b>The Problem:</b> <b>Portfolio v1</b> lacked in the visuals department. The styling and layout were inconsistent, and the content did not flow like a professional portfolio website.
 		<br><br>
-		<b>The Solution:</b> <b>Portfolio v2</b> solves this by rewriting everything from the ground up to make sure the codebase is clean and maintainable compared to its predecessor. Utilizing my new profound knowledge and refined skill set, I created a professional landing page with a unique branding and visual identity tied to my pseudonym.
+		<b>The Solution:</b> <b>Portfolio v2</b> solves this by rewriting everything from the ground up to make sure the codebase is clean and maintainable compared to its predecessor. Utilizing my newfound knowledge and refined skill set, I created a professional landing page with a unique branding and visual identity tied to my pseudonym.
       </td>
     </tr>
     <tr>
@@ -56,7 +56,7 @@
         <br><br>
         ↳ Powered by <a href="https://github.com/NeKoRoSYS/NeKoRoPIE">NeKoRoPIE</a>!
 		<br><br>
-		<b>The Problem:</b> How-to videos that teach how to make bots for Discord are often outdated or complete.
+		<b>The Problem:</b> How-to videos that teach how to make bots for Discord are often outdated or incomplete.
 		<br><br>
 		<b>The Solution:</b> I worked on <b>NeKoRoBOT</b> to provide a reliable template to make Discord bots using a polyglot monorepo + microservices setup.
       </td>
