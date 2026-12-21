@@ -183,7 +183,11 @@ Service fee varies depending on complexity and time spent.
 <br>
 <br>
 
-
+<details>
+  <summary align="center" style="font-size: 1.5em; font-weight: bold; cursor: pointer;">
+    <i>Sponsor Me</i>
+  </summary>
+	
 <h2 align="center"> Sponsorship </h2>
 <br>
 <br>
@@ -233,3 +237,4 @@ bc1qw80kkgu8yp4mwzuzddygmnyamcjesfavwmer8a
 <br>
 
 <p align="center">Sponsoring me is not a must but will be immensely appreciated!</p>
+</details>
