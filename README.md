@@ -56,7 +56,7 @@
         <br><br>
         ↳ Powered by <a href="https://github.com/NeKoRoSYS/NeKoRoPIE">NeKoRoPIE</a>!
 		<br><br>
-		<b>The Problem:</b> How-to videos that teach how to make bots for Discord are often outdated nor are they complete.
+		<b>The Problem:</b> How-to videos that teach how to make bots for Discord are often outdated or complete.
 		<br><br>
 		<b>The Solution:</b> I worked on <b>NeKoRoBOT</b> to provide a reliable template to make Discord bots using a polyglot monorepo + microservices setup.
       </td>
@@ -126,9 +126,9 @@ Generating code is one thing, but you also need someone who can understand and l
 - Software Containerization and Orchestration
 - Discord Chatbots Development
 
-If your idea does not fall under any of these categories, you are still welcome to contact me and discuss about it.
+If your idea does not fall under any of these categories, you are still welcome to contact me and discuss it.
 
-I do contracted or otherwise freelance work; though, I am also open for internships and full-time opportunities. For business inquiries, you may contact me through the links below.
+I do contracted or otherwise freelance work; though, I am also open to internships and full-time opportunities. For business inquiries, you may contact me through the links below.
 - [Discord](https://discord.gg/qJp2ByQZq4) - `@nekorosys`
 - <a href="https://linkedin.com/in/malibiran-johnmarky" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 - <a href="mailto:nekorosys@gmail.com" target="_blank" rel="noopener noreferrer">Send an e-mail</a>
