@@ -56,7 +56,7 @@
         <br><br>
         ↳ Powered by <a href="https://github.com/NeKoRoSYS/NeKoRoPIE">NeKoRoPIE</a>!
 		<br><br>
-		<b>The Problem:</b> How-to videos that teach how to make bots for Discord are often outdated or incomplete.
+		<b>The Problem:</b> How-to videos that teach how to build Discord bots that are often outdated or incomplete.
 		<br><br>
 		<b>The Solution:</b> I worked on <b>NeKoRoBOT</b> to provide a reliable template to make Discord bots using a polyglot monorepo + microservices setup.
       </td>
@@ -124,7 +124,7 @@ Generating code is one thing, but you also need someone who can understand and l
 - Web Design and General UI/UX
 - RESTful API, WebSockets, and Databases
 - Software Containerization and Orchestration
-- Discord Chatbots Development
+- Discord Chatbot Development
 
 If your idea does not fall under any of these categories, you are still welcome to contact me and discuss it.
 
